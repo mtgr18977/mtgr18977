@@ -1,66 +1,40 @@
-# Technical Writer | Transforming Complex Technology into Accessible Solutions
+# Paulo Guilherme Pilotti Duarte
 
-Python Developer and Technical Writer with 3+ years of experience creating tools that optimize workflows and technical documentation. Proven track record of reducing documentation time by 76% and decreasing support requests by 30% through automation and intelligent interfaces.
+Software developer who builds with AI coding agents. I write the spec, set up the agents' context, review the code and tests they produce, and own the design decisions. I came to development through technical documentation and software localization, which is where I learned to specify precisely and test before anything ships.
 
-## 🚀 Professional Impact
+Porto Alegre, Brazil (UTC-3) · [paulogpd.com.br](https://paulogpd.com.br) · [LinkedIn](https://www.linkedin.com/in/paulogpd/) · guilhermepilotti@gmail.com
 
-- **ABC Fitness** - Technical Writer.
-- **WriteChoice** – Developing documentation for international clients
-- **Segura** – Created the style guide and AI-powered tools that automated documentation processes
-- **Azion Tech** – Developed the style guide and contributed to documenting the company's new systems, focusing on Dev Writing for enhanced Developer Experience
+## Now
 
-## 🛠️ Featured Projects
+**Senior Software Developer at ABC Fitness.** I ship full-stack features (Go, TypeScript, JavaScript) for an API self-service portal by directing Claude Code and Cursor, and keep the agents' context lean with AGENTS.md files, Cursor rules and skills across three repositories.
 
-- [Simple Tools](https://github.com/mtgr18977/FerramentasSimplesWeb) – Suite of productivity tools for daily use
-- [Simple Games](https://github.com/mtgr18977/jogos_simples) – Collection of classic games built with JavaScript
-- [Complete Assessment](https://github.com/mtgr18977/parecer-total) – Descriptive assessment generator compliant with LDB standards, designed to help teachers automate the evaluation process
-- [Sassamaru-25-BR](https://github.com/mtgr18977/sassamaru-br-25) – Hybrid football match prediction model combining the statistical power of Poisson distribution with dynamic Elo rating adjustments
-- [Sassamaru-25 Standalone](https://github.com/mtgr18977/sassamaru-25-standalone) – Standalone version of the Brazilian Championship results predictor using a hybrid Poisson + Elo model, with recent form adjustments and result weighting based on Elo differentials
-- [Street Fighter 6 - Companion App](https://github.com/mtgr18977/SF6-Companion-App) - Android app (`.apk`) to help new players on Street Fighter 6 to understand the game community terminology, get access to the characters' data frames, and the combo list.
-- [WebDAV Blog system](https://paulogpd.com.br/blog/) - WebDAV + Python blog system to use the Fastmail space and static site feature.
-- [API Documentation examples](https://paulogpd.com.br/api-docs/) - three API docs as an example of my workflow and style.
-- [Sassamaru BR-26](https://sassamaru-26.netlify.app/) - update on the previous prediction model (Sassamaru-25) with extended capabilities and a homepage with technical aspects and mini-apps.
+## Featured projects
 
-## 💻 Core Technologies
+| Project | What it is |
+|---|---|
+| [Sassamaru 2026](https://sassamaru-26.netlify.app/) · [code](https://github.com/mtgr18977/sassamaru-site-br26) | Brazilian football predictions (Série A, Série B and the 2026 World Cup), built with Claude Code from a CLAUDE.md that works as the living spec. Poisson model with Dixon-Coles and Elo. A walk-forward backtest fails any change that doesn't beat the baseline (log-loss 1.027 vs 1.055 over 1,140 matches). Eight test suites, an axe-core accessibility audit with zero violations, and an interface in Portuguese, English and Chinese. Successor of [Sassamaru-25](https://github.com/mtgr18977/sassamaru-br-25). |
+| [APITerm](https://api-terminology.netlify.app/) · [code](https://github.com/mtgr18977/cle-api-tw) | NLP pipeline in Python and spaCy that extracts the terminology of public OpenAPI specs (Stripe, GitHub, Kubernetes) against a news corpus, with consistency checks and an LLM-assisted evaluation treated as a draft, not a gold standard. |
+| [Blog publishing system](https://paulogpd.com.br/blog/) | Static publishing system in Python over WebDAV, using Fastmail's file storage and static site feature. |
+| [API documentation examples](https://paulogpd.com.br/api-docs/) | Three API docs that show my documentation workflow and style. |
 
-**Backend & Infrastructure**
-- Python | AWS | REST APIs | Microservices | System Integrations
+Other projects: [Simple Tools](https://github.com/mtgr18977/FerramentasSimplesWeb) (everyday productivity tools), [Simple Games](https://github.com/mtgr18977/jogos_simples) (classic games in JavaScript), [Parecer Total](https://github.com/mtgr18977/parecer-total) (generator of descriptive student assessments) and [Street Fighter 6 Companion](https://github.com/mtgr18977/SF6-Companion-App) (Android app with community terminology, frame data and combos for new players).
 
-**Frontend & Web**
-- React.js | JavaScript | HTML5/CSS3 | Single Page Applications | Responsive Design
+## Background
 
-**DevOps & Cloud**
-- Docker | AWS/Azure/GCP | CI/CD Pipelines | GitHub Actions | Containerization
+- **Segura (senhasegura), 2023–2025:** automated the changelog, cutting the team's time to close it by about 75%; wrote the Python scripts that converted more than 350 documents from Document360 to GitBook; built a RAG proof of concept; owned the documentation style guide.
+- **WriteChoice, 2025:** validated client documentation through MCP servers, including one that ran the Vale prose linter with each project's style rules.
+- **Azion, 2022–2023:** coded improvements to the Astro documentation portal; documented Edge Computing, Serverless, APIs and SDKs in Portuguese and English.
+- **Before 2022:** 11 years as a software translator and localizer (Ericsson, Intel, Amazon Games), testing what I localized; research fellow in computational terminology at UFRGS.
 
-## 🎯 Specialized Skills
+## Tools
 
-- Technical Writing & API Documentation
-- Linguistic Automation & Portuguese NLP
-- Quality Assurance
-- Python and JavaScript Development
+- **AI-assisted development:** Claude Code, Cursor, agent skills, AGENTS.md and CLAUDE.md, MCP servers
+- **Languages:** Go, TypeScript, JavaScript, Python, HTML and CSS
+- **APIs and testing:** REST, OpenAPI 3.0 and 3.1, Postman, Doc Detective, Git, GitHub Actions
+- **Documentation:** Markdoc, Vale, Mintlify, ReadMe, GitBook
 
-## 📚 Education & Certifications
+## Education
 
-- Bachelor's Degree in English Language and Literature | UFRGS (2016)
-- Statistics and Machine Learning | USP (2024)
-- Postgraduate Degree in Computer Science | Anhanguera (2023)
-- Technology Degree in Systems Analysis | Focus Faculdade (2027)
-- Fluent in English – International team collaboration experience
-
-## 🔍 Current Focus
-
-Currently developing solutions that integrate AI and automation to optimize documentation and technical communication workflows. Specialized in creating tools that reduce complexity and increase productivity for developers and technical writers.
-
-**Contact:** paulo@paulogpd.com.br | [LinkedIn](https://www.linkedin.com/in/paulogpd/) | +55 51 999587120
-
----
-
-### Key Improvements Made:
-
-1. **Professional tone** maintained throughout while improving readability
-2. **Consistent formatting** with proper capitalization and punctuation
-3. **Clearer structure** with better-defined sections
-4. **Enhanced descriptions** that better highlight your technical expertise
-5. **Improved project descriptions** to be more compelling to potential employers
-6. **Streamlined skills section** with logical groupings
-7. **More professional language** suitable for international audiences seeking API documentation specialists
+- Systems Analysis and Development, Grupo Focus de Educação (in progress)
+- Statistics, R and Machine Learning fundamentals, USP (2024)
+- Licenciatura in Letras (English), UFRGS (2016)
